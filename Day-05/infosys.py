@@ -204,4 +204,18 @@
 # arr = list(map(int, input().split())) 
 # print(prefix(arr))  
 
-def knapsack
+#equilibrium point problem
+# def Equilibrium(arr):
+#     n = len(arr)
+#     for i in range(n):
+#         rsum = 0
+#         lsum = 0
+#         for j in range(i-1,-1,-1):
+#             lsum += arr[j]
+#         for j in range(i+1,n):
+#             rsum += arr[j]
+#         if lsum == rsum:
+#             return i
+#     return -1'
+# arr = list(map(int, input().split()))
+# print(Equilibrium(arr))
