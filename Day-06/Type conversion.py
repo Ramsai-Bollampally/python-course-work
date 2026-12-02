@@ -52,3 +52,8 @@ print(s, type(s))
 print(bool(s))
 print(tuple(s), set(s))
 print(list(s))
+
+
+
+
+
