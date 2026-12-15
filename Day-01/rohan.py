@@ -155,9 +155,9 @@
 #     a[j+1]=key
 # print(a)
 #merge sort
-import array
+# import array
 
-from numpy import stack
+# from numpy import stack
 
 
 # array = [38, 27, 43, 3, 9, 82, 10]
