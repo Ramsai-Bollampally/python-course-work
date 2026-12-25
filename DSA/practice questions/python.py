@@ -88,8 +88,7 @@
 # Accept two integers and calculate their least common multiple without using math.lcm().
 # Explanation: Start checking multiples of the larger number until a number divisible by both inputs is found.
 
-         
-0;9 bnnnn
+        
 
 
         
